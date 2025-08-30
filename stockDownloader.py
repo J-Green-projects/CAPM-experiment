@@ -10,7 +10,7 @@ sixMonthsAgo = dateToday - pd.DateOffset(months=6)
 todayYFformattedString = dateToday.strftime("%Y-%m-%d")
 sixMonthsAgoYFformattedString = sixMonthsAgo.strftime("%Y-%m-%d")
 
-stockData = yf.download(["AAPL", "SPY"], interval="1wk", start=sixMonthsAgoYFformattedString, end=todayYFformattedString)
+stockData = yf.download([stockToGet, "SPY"], interval="1wk", start=sixMonthsAgoYFformattedString, end=todayYFformattedString)
 
 print(stockData)
 
